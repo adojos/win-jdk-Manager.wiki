@@ -9,14 +9,19 @@ Simply double-click the main script file named 'jdkManager.vbs' to launch the ut
 ## Screenshots
 
 
-**After launching the utility, the script auto scans the local system for potential JAVA installations (32bit/64bit)**
+**STEP 1**
+
+**After launching the utility, the script auto scans the local system for potential JAVA installations (32bit/64bit) and your current environment variables (both SYSTEM and USER)**
 
 ![](https://github.com/testoxide/win-jdk-Manager/blob/master/docs/User-Interface1.PNG)
 
 
 ***
 
+**STEP 2**
 
-**After the scan is complete, the script presents the 'Interactive' mode where you can choose your options ..**
+**After the scan is complete, the script continues into 'Interactive' mode where you can choose your options ..**
+
+_Please note that the current version only supports setting 'SYSTEM' variable and not 'USER' variables_
 
 ![](https://github.com/testoxide/win-jdk-Manager/blob/master/docs/User-Interface5.PNG)
